@@ -13,7 +13,7 @@
     </a>
     <!-- downloads-badge:start -->
     <a href="#downloads">
-      <img src="https://img.shields.io/badge/Downloads-16.8k-c2410c?style=for-the-badge&logo=github&logoColor=white" alt="Downloads: 16,750" />
+      <img src="https://img.shields.io/badge/Downloads-16.8k-c2410c?style=for-the-badge&logo=github&logoColor=white" alt="Downloads: 16,822" />
     </a>
 <!-- downloads-badge:end -->
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
@@ -232,7 +232,7 @@ The application is fully localized into **24 languages**: English, Turkish, Germ
 ## Downloads
 
 <!-- downloads:start -->
-**16,750** downloads across **88** releases · latest [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7): **425** · updated 2026-11-29
+**16,822** downloads across **88** releases · latest [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7): **495** · updated 2026-11-30
 
 Counts the installer and portable archive downloads of every release. Update checks made by the app are not counted.
 
@@ -241,7 +241,7 @@ Counts the installer and portable archive downloads of every release. Update che
 
 | Release | Date | Downloads |
 |---|---|---:|
-| [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7) | 2026-11-27 | 425 |
+| [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7) | 2026-11-27 | 495 |
 | [v1.29.6](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.6) | 2026-11-19 | 641 |
 | [v1.29.5](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.5) | 2026-11-15 | 379 |
 | [v1.29.4](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.4) | 2026-11-15 | 11 |
@@ -263,7 +263,7 @@ Counts the installer and portable archive downloads of every release. Update che
 | [v1.26](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.26) | 2026-10-10 | 262 |
 | [mwcb_125](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_125) | 2026-10-03 | 234 |
 | [mwcb_1248](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1248) | 2026-10-03 | 91 |
-| [mwcb_1247](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1247) | 2026-10-02 | 514 |
+| [mwcb_1247](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1247) | 2026-10-02 | 515 |
 | [mwcb_1246](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1246) | 2026-10-01 | 128 |
 | [mwcb_1245](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1245) | 2026-09-30 | 223 |
 | [mwcb_1244](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1244) | 2026-09-25 | 432 |
@@ -282,7 +282,7 @@ Counts the installer and portable archive downloads of every release. Update che
 | [mwcb_1217](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1217) | 2026-04-01 | 150 |
 | [mwcb_1216](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1216) | 2026-04-01 | 145 |
 | [mwcb_1215](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1215) | 2026-03-22 | 644 |
-| [mwcb_1214](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1214) | 2026-03-22 | 79 |
+| [mwcb_1214](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1214) | 2026-03-22 | 80 |
 | [mwcb_1213](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1213) | 2026-03-21 | 93 |
 | [mwcb_1212](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1212) | 2026-03-20 | 163 |
 | [mwcb_1211](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1211) | 2026-03-18 | 126 |
