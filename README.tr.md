@@ -13,7 +13,7 @@
     </a>
     <!-- downloads-badge:start -->
     <a href="#downloads">
-      <img src="https://img.shields.io/badge/%C4%B0ndirme-17k-c2410c?style=for-the-badge&logo=github&logoColor=white" alt="İndirme: 17.002" />
+      <img src="https://img.shields.io/badge/%C4%B0ndirme-17.1k-c2410c?style=for-the-badge&logo=github&logoColor=white" alt="İndirme: 17.057" />
     </a>
 <!-- downloads-badge:end -->
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
@@ -234,7 +234,7 @@ Uygulama **24 dile** tamamen çevrilmiştir: İngilizce, Türkçe, Almanca, İsp
 ## İndirmeler
 
 <!-- downloads:start -->
-**88** sürümde toplam **17.002** indirme · son sürüm [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7): **669** · güncelleme 2026-12-04
+**88** sürümde toplam **17.057** indirme · son sürüm [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7): **723** · güncelleme 2026-12-05
 
 Her sürümün kurulum dosyası ve taşınabilir arşiv indirmelerini sayar. Uygulamanın yaptığı güncelleme denetimleri sayılmaz.
 
@@ -243,7 +243,7 @@ Her sürümün kurulum dosyası ve taşınabilir arşiv indirmelerini sayar. Uyg
 
 | Sürüm | Tarih | İndirme |
 |---|---|---:|
-| [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7) | 2026-11-27 | 669 |
+| [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7) | 2026-11-27 | 723 |
 | [v1.29.6](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.6) | 2026-11-19 | 644 |
 | [v1.29.5](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.5) | 2026-11-15 | 379 |
 | [v1.29.4](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.4) | 2026-11-15 | 11 |
@@ -268,7 +268,7 @@ Her sürümün kurulum dosyası ve taşınabilir arşiv indirmelerini sayar. Uyg
 | [mwcb_1247](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1247) | 2026-10-02 | 515 |
 | [mwcb_1246](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1246) | 2026-10-01 | 128 |
 | [mwcb_1245](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1245) | 2026-09-30 | 223 |
-| [mwcb_1244](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1244) | 2026-09-25 | 435 |
+| [mwcb_1244](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1244) | 2026-09-25 | 436 |
 | [mwcb_1243](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1243) | 2026-09-24 | 93 |
 | [mwcb_1242](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1242) | 2026-09-23 | 255 |
 | [mwcb_1241](https://github.com/Multron-Community/MultronWcleaner/releases/tag/mwcb_1241) | 2026-09-23 | 76 |
