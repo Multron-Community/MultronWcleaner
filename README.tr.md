@@ -13,7 +13,7 @@
     </a>
     <!-- downloads-badge:start -->
     <a href="#downloads">
-      <img src="https://img.shields.io/badge/%C4%B0ndirme-17.1k-c2410c?style=for-the-badge&logo=github&logoColor=white" alt="İndirme: 17.133" />
+      <img src="https://img.shields.io/badge/%C4%B0ndirme-17.2k-c2410c?style=for-the-badge&logo=github&logoColor=white" alt="İndirme: 17.214" />
     </a>
 <!-- downloads-badge:end -->
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
@@ -234,7 +234,7 @@ Uygulama **24 dile** tamamen çevrilmiştir: İngilizce, Türkçe, Almanca, İsp
 ## İndirmeler
 
 <!-- downloads:start -->
-**88** sürümde toplam **17.133** indirme · son sürüm [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7): **768** · güncelleme 2026-12-06
+**88** sürümde toplam **17.214** indirme · son sürüm [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7): **849** · güncelleme 2026-12-07
 
 Her sürümün kurulum dosyası ve taşınabilir arşiv indirmelerini sayar. Uygulamanın yaptığı güncelleme denetimleri sayılmaz.
 
@@ -243,7 +243,7 @@ Her sürümün kurulum dosyası ve taşınabilir arşiv indirmelerini sayar. Uyg
 
 | Sürüm | Tarih | İndirme |
 |---|---|---:|
-| [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7) | 2026-11-27 | 768 |
+| [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7) | 2026-11-27 | 849 |
 | [v1.29.6](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.6) | 2026-11-19 | 644 |
 | [v1.29.5](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.5) | 2026-11-15 | 379 |
 | [v1.29.4](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.4) | 2026-11-15 | 11 |
