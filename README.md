@@ -13,7 +13,7 @@
     </a>
     <!-- downloads-badge:start -->
     <a href="#downloads">
-      <img src="https://img.shields.io/badge/Downloads-17.6k-c2410c?style=for-the-badge&logo=github&logoColor=white" alt="Downloads: 17,638" />
+      <img src="https://img.shields.io/badge/Downloads-17.7k-c2410c?style=for-the-badge&logo=github&logoColor=white" alt="Downloads: 17,664" />
     </a>
 <!-- downloads-badge:end -->
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
@@ -226,7 +226,7 @@ The application is fully localized into **24 languages**: English, Turkish, Germ
 ## Downloads
 
 <!-- downloads:start -->
-**17,638** downloads across **88** releases · latest [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7): **1,249** · updated 2026-12-19
+**17,664** downloads across **88** releases · latest [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7): **1,275** · updated 2026-12-20
 
 Counts the installer and portable archive downloads of every release. Update checks made by the app are not counted.
 
@@ -235,7 +235,7 @@ Counts the installer and portable archive downloads of every release. Update che
 
 | Release | Date | Downloads |
 |---|---|---:|
-| [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7) | 2026-11-27 | 1,249 |
+| [v1.29.7](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.7) | 2026-11-27 | 1,275 |
 | [v1.29.6](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.6) | 2026-11-19 | 646 |
 | [v1.29.5](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.5) | 2026-11-15 | 380 |
 | [v1.29.4](https://github.com/Multron-Community/MultronWcleaner/releases/tag/v1.29.4) | 2026-11-15 | 12 |
